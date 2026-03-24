@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>instagram</title>
+    <style>
+        img{
+            height: 100px;
+            width:100px
+        }
+    </style>
+</head>
+<body>
+    <h2>This page belongs to <%= data.name %></h2>
+    <button>Follow</button>
+    <button>Message</button>
+    <P>followers : <%= data.followers %> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    following : <%= data.following %> </P>
+    <hr>
+    <% for(let post of data.posts){
+        %>
+        <img src="<%= post.image %>" alt="some img"/>
+        <P>
+        Links : <%= post.likes %> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; comments : <%=
+        post.comments %>
+            </P>
+
+   <%  } %>
+</body>
+</html>

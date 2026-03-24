@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/style.css"
+</head>
+<body>
+    <H2> This page belong to @ <%= data.name%> </H2>
+    <button>Follow</button>
+    <button>msg</button>
+    <P>Followers : <%= data.followers %></P>
+    <P>Following : <%= data.following %> </P>
+    <hr>
+
+   <% for(let post of data.posts){ %>
+        <img src="<%=post.image%>" alt="some img">
+        <P>Likes : <%= post.likes %></P>
+         <P>comments : <%= post.comments %> </P>
+
+    <%} %>
+    
+</body>
+<script src="app.js"></script>
+</html>
+
